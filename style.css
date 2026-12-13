@@ -1,1 +1,204 @@
 
+/* Базовые настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101114;
+    color: #eeeeee;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Верхняя панель */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 10%;
+    border-bottom: 1px solid #292a30;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #7cdb9b;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #aaaaaa;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #7cdb9b;
+}
+
+/* Главный экран */
+.hero {
+    min-height: 520px;
+    padding: 130px 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.tag {
+    color: #7cdb9b;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 72px);
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #7cdb9b;
+}
+
+.hero-text {
+    max-width: 550px;
+    color: #aaaaaa;
+    margin: 20px 0 30px;
+    font-size: 18px;
+}
+
+/* Кнопки */
+.button {
+    display: inline-block;
+    background: #7cdb9b;
+    color: #101114;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #a0f0b8;
+    transform: translateY(-3px);
+}
+
+/* Разделы */
+.section {
+    padding: 80px 10%;
+    border-top: 1px solid #292a30;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.section > p {
+    color: #aaaaaa;
+    max-width: 650px;
+}
+
+/* Карточки проектов */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background: #191a1f;
+    border: 1px solid #303139;
+    border-radius: 10px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: #7cdb9b;
+    transform: translateY(-5px);
+}
+
+.project-number {
+    color: #7cdb9b;
+    font-size: 14px;
+}
+
+.project-card h3 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.project-card p {
+    color: #aaaaaa;
+    margin-bottom: 20px;
+}
+
+.project-type {
+    color: #7cdb9b;
+    font-size: 13px;
+}
+
+/* Контакты */
+.contact {
+    text-align: center;
+}
+
+.contact .button {
+    margin-top: 25px;
+}
+
+/* Нижняя часть */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777777;
+    border-top: 1px solid #292a30;
+    font-size: 13px;
+}
+
+/* Адаптация для телефонов */
+@media (max-width: 650px) {
+    .header {
+        padding: 20px 6%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 18px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 100px 6%;
+        min-height: 450px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
